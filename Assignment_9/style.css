@@ -1,0 +1,410 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+  padding-left: 4%;
+  padding-right: 4%;
+  padding-top: 10px;
+}
+:root {
+  --primary: #ffffff;
+  --secondary: black;
+}
+main {
+  height: 100%;
+  width: 100%;
+  padding-bottom: 3%;
+}
+
+nav {
+  height: 10vh;
+  width: 100%;
+  display: flex;
+  cursor: pointer;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid rgba(96, 96, 96, 0.06);
+}
+nav .logo-side {
+  height: 100%;
+  width: 30%;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 16px;
+}
+
+nav .logo-side button {
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  padding: 4px 8px;
+  background-color: transparent;
+  border-radius: 20px;
+  border: 1px solid black;
+  font-family: serif;
+  position: relative;
+  overflow: hidden;
+  transition: all 0.2s linear;
+}
+
+nav .logo-side button::after {
+  transition: all 0.4s linear;
+  content: "";
+  height: 50px;
+  width: 50px;
+  background-color: antiquewhite;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  border-radius: 50%;
+  transform: translate(-50%, -50%) scale(0);
+  z-index: -1;
+}
+nav .logo-side button:hover::after {
+  transform: translate(-50%, -50%) scale(4);
+}
+
+nav .logo-side button:hover {
+  color: rgb(0, 0, 0);
+}
+
+nav .logo-side button:active {
+  transform: scale(0.8);
+}
+
+nav .about-side {
+  height: 100%;
+  width: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 40%;
+}
+
+nav .about-side ul {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20%;
+  margin-right: 20px;
+}
+nav .about-side ul a {
+  text-decoration: none;
+  font-size: 1rem;
+  font-family: serif;
+  justify-content: space-around;
+  color: rgb(0, 0, 0);
+  transition: all 0.3s linear;
+  position: relative;
+}
+
+nav .about-side ul a:nth-child(5) {
+  display: flex;
+  align-items: center;
+}
+span {
+  position: relative;
+}
+span .count {
+  height: 20px;
+  width: 20px;
+  background-color: antiquewhite;
+  color: var(--secondary);
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  position: absolute;
+  top: -1px;
+  right: -25px;
+  font-size: 16px;
+}
+
+nav .about-side a::after {
+  content: "";
+  height: 1px;
+  width: 0%;
+  background-color: black;
+  position: absolute;
+  bottom: 0%;
+  left: 50%;
+  transform: translateX(-50%);
+}
+nav .about-side a:hover::after {
+  width: 100%;
+  transition: all 0.3s linear;
+}
+
+nav .about-side button {
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  padding: 9px 11px;
+  border: 1px solid black;
+  background: transparent;
+  border-radius: 20px;
+  font-family: serif;
+  transition: all 0.3s linear;
+  position: relative;
+  overflow: hidden;
+  color: black;
+  transition: all 0.2s linear;
+  cursor: pointer;
+}
+
+nav .about-side button::after {
+  transition: all 0.4s linear;
+  content: "";
+  height: 50px;
+  width: 50px;
+  background-color: black;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  border-radius: 50%;
+  transform: translate(-50%, -50%) scale(0);
+  z-index: -1;
+}
+nav .about-side button:hover::after {
+  transform: translate(-50%, -50%) scale(4);
+}
+nav .about-side button:hover {
+  color: white;
+}
+nav .about-side button:active {
+  transform: scale(0.8);
+}
+
+/* Nav khatm  */
+
+section.header {
+  height: calc(100% - 10vh);
+  width: 100%;
+}
+
+section.header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  flex-direction: column;
+  padding: 20px;
+  padding-top: 130px;
+}
+section.header h1 {
+  font-size: 6rem;
+  font-family: sans-serif;
+  width: 100%;
+  font-weight: 500;
+}
+
+section.header p {
+  font-size: 1.5rem;
+  font-family: serif;
+  width: 50%;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+section.header button {
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+  font-size: 16px;
+
+  font-weight: 500;
+  padding: 16px 28px;
+  border: 1px solid black;
+  background-color: black;
+  border-radius: 60px;
+  font-family: serif;
+  transition: all 0.3s linear;
+  position: relative;
+  overflow: hidden;
+  color: rgb(255, 255, 255);
+  transition: all 0.2s linear;
+  cursor: pointer;
+}
+
+section.header button:active {
+  transform: scale(0.8);
+}
+
+section.header button:hover {
+  color: black;
+  background-color: rgb(251, 251, 32);
+}
+
+section.header2 {
+  height: 15%;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  /* justify-content: center; */
+}
+
+.header2 .carousel {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  overflow: hidden;
+  gap: 10em;
+  flex-direction: row;
+  flex-wrap: nowrap;
+}
+
+.carousel::-webkit-scrollbar {
+  display: none;
+}
+.group {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 10em;
+  animation: spin 10s infinite linear;
+  min-width: max-content;
+  will-change: transform;
+  flex-shrink: 0;
+}
+
+@keyframes spin {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(calc(-100% - 10em));
+  }
+}
+.cards {
+  flex-shrink: 0;
+}
+
+section.header3 {
+  height: 70%;
+  width: 100%;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  border-bottom: 1px solid rgba(88, 88, 88, 0.07);
+}
+section.header3 .box {
+  height: 90%;
+  width: 100%;
+  overflow: hidden;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 25px;
+}
+section.header3 .box .boxes {
+  height: 80%;
+  width: 20%;
+  background-color: #efefef;
+  padding: 60px 50px 0px;
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+  gap: 30px;
+}
+section.header3 .box .boxes h1{
+  font-size: 1.5rem;
+  font-weight: 500;
+}
+section.header3 .box .boxes p{
+  font-weight: 200;
+  color: rgba(34, 34, 34, 0.774);
+}
+section.header3 .box .boxes h5{
+  border-bottom: 1px solid black;
+  cursor: pointer;
+}
+
+section.header3 h4{
+  font-size:0.7em;
+  font-weight: 100;
+}
+
+section.header4{
+  height: 20vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+
+section.header4 .left1{
+  height: 100%;
+  width: 16vw;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+section.header4 .right1{
+  height: 100%;
+  width: 9vw;
+    display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+section.header4 .left1 h1{
+  font-size: 2.4rem;
+  font-weight: 400;
+}
+
+section.header4 .right1 button{
+  padding: 12px 24px ;
+  font-size: 14px;
+  border-radius: 30px;
+  border: 1px solid black;
+  transition: all 0.2s linear;
+  cursor: pointer;
+}
+section.header4 .right1 button:hover{
+  background-color: black;
+  color: white;
+}
+
